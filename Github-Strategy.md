@@ -53,7 +53,8 @@ PRs should be linked to the corresponding issue or user story in the issue track
 # •	Issues
 ### o	Clear and Specific Titles: 
 Issue titles should be clear, specific, and descriptive, summarizing the problem or task being addressed.
-### o	Detailed Description: Issues should include a detailed description of the problem, task, or user story, including acceptance criteria and any relevant context or constraints.
+### o	Detailed Description: 
+Issues should include a detailed description of the problem, task, or user story, including acceptance criteria and any relevant context or constraints.
 ### o	Assignment and Labels: 
 Assign issues to the appropriate team member and apply relevant labels (e.g., bug, enhancement, documentation) to categorize and prioritize tasks.
 

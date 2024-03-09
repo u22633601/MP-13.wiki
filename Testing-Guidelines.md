@@ -1,6 +1,7 @@
 # Here we shall guide you with writing a test for code
 
 # End-to-end Testing
+Unit testing is a software development process in which the smallest testable parts of an application, called units, are individually scrutinized for proper operation
 ## o	Test Planning 
 ## o	Test Design
 ## o	Test Execution Results Analysis

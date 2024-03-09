@@ -7,8 +7,6 @@ Furthermore, the project aspires to ensure robust security measures and user pri
 
 In essence, the X Clone project seeks to offer a comprehensive emulation of Twitter's functionality, coupled with enhancements aimed at refining the user experience and addressing evolving user needs. Through meticulous attention to detail and a commitment to excellence, the project endeavors to establish itself as a credible alternative while providing users with a seamless transition and an enriched social media experience.
 
-# User Requirements and Functionality
-
 # User Identification
 •	Third-Party or Public Users
 o	Third-Party Users or public users are individuals that will utilize/interact with the application/platform for personal reasons. They are not directly affiliated with the platform, nor do they have a direct registration (Twitter Blue/ Premium Accounts) with the platform. They will access the platform’s content or features without having an account or official relationship.
@@ -19,9 +17,34 @@ o	Twitter Example: These are users that will create accounts using their email a
 •	Registry Users
 o	These Registry Users are entities listed within the platform’s registry or directory. These users will either have verified accounts, associated with business or organizations and might be public figures. They have authenticated by the platform and will often have special privileges or features, such verified badges and access to additional tools.
 o	Twitter Example: Registry Users will often be individuals that have verified accounts, such as celebrities, politicians, brands, and prominent figures. Twitter will confirm these user’s identities through their verification system and grant them their verification badge next to their name for increased visibility on the platform.
-
-# User Functionality
 # Functional Requirements 
+## o	User Registration and Authentication
+	The system shall allow users to register for an account by providing a valid email address, username, and password.
+	The system shall authenticate users upon login using valid credentials and grant access to their personalized profiles and features.
+## o	Posting and Sharing Content
+	Users shall be able to create, edit, and delete posts (tweets) containing text, images, videos, or links.
+	Users shall have the option to share posts publicly with all users or restrict visibility to specific followers or groups.
+	The system shall support the ability to retweet and quote tweets, allowing users to share content from other users with their followers.
+## o	Interacting with Content
+	User shall have the ability to like, leave comments on, and reply to posts from other users.
+	The system will display interactions such as likes, comments, and retweets on post in real-time to users’ timelines.
+	User will have the option to follow other users and shall receive updates from their posts in their timelines.
+
+## o	Profile Management
+	Users shall be able to customize their profiles by adding a profile picture, header image, bio, location, website link, and other personal information.
+	Users shall have the ability to edit their profile settings, including privacy settings, notification preferences, and account security options.
+## o	Search and Discovery
+	The system shall provide a search functionality allowing users to find other users, posts, hashtags, or topics of interest.
+	Users shall be able to discover trending topics, hashtags, and popular accounts based on their interests and engagement.
+## o	Notification and Messaging
+	The system shall send notifications to users for relevant activities such as new followers, likes, comments, mentions, and direct messages.
+	Users shall be able to send direct messages (DMs) to other users privately for one-on-one conversations or group chats.
+## o	Content Moderation and Reporting
+	The system shall include moderation features to detect and remove inappropriate or abusive content, such as hate speech, harassment, or spam.
+	Users shall have the ability to report posts or users for violating community guidelines, prompting review and action by moderators or administrators.
+## o	Analytics and Insights
+	The system shall provide users with analytics and insights about their account activity, including follower growth, engagement metrics, and popular posts.
+	Administrators shall have access to broader analytics for monitoring overall platform performance, user behavior trends, and system usage patterns.
 # Subsystems
 •	User Authentication and Authorization System: 
 o	This subsystem manages user accounts, authentication processes (such as login and password management), and authorization levels (determining what actions each user can perform).

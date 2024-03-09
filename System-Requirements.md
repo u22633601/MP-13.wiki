@@ -66,6 +66,32 @@ o	Provides users, advertisers, and developers with analytics and insights about 
 # Use Case Diagrams
 # Class Diagram
 # Non-functional Requirements
+## Performance
+### Response Time: 
+The system shall respond to user interactions (e.g., posting tweets, loading timelines) within a maximum response time of X seconds to ensure a responsive user experience.
+### Throughput: 
+The system shall support a minimum number of concurrent users or requests, ensuring high performance and scalability during peak usage periods.
+## Reliability
+### Availability: 
+The system shall maintain an uptime of at least 99.9% to ensure continuous availability and accessibility for users.
+### Fault Tolerance: 
+The system shall be resilient to failures and errors, with mechanisms in place to recover gracefully and minimize disruption to users.
+## Security
+### Authentication and Authorization: 
+The system shall enforce robust authentication and authorization mechanisms to ensure that only authorized users can access and modify sensitive data or functionalities.
+Data Encryption: 
+The system shall encrypt sensitive user data (e.g., passwords, personal information) to protect against unauthorized access or data breaches.
+## Usability
+### User Interface Design: 
+The system shall have an intuitive and user-friendly interface, with clear navigation, consistent design patterns, and accessibility features to accommodate users with diverse needs.
+## Maintainability
+### Code Maintainability: 
+The system shall use modular and well-documented code architecture, adhering to coding standards and best practices to facilitate ease of maintenance and future enhancements.
+### Documentation: 
+The system shall include comprehensive documentation covering system architecture, design decisions, APIs, and deployment procedures to aid developers and administrators in managing and troubleshooting the system.
+## Compliance
+### Ethical Considerations: 
+The system shall adhere to ethical guidelines and principles, promoting transparency, fairness, and responsible use of user data and content.
 # System Architectural Design
 # Services Utilized 
 

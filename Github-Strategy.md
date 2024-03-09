@@ -23,8 +23,26 @@ Release workflow automates the process of creating and publishing new releases o
 ## o   Test
 Test workflow runs automated tests, including unit tests, integration tests, and end-to-end tests, to verify the correctness and functionality of the software. It provides feedback to developers on the quality of their changes and helps prevent regressions.
 # •	Branching Strategy
+## o	Use of Main/Branch Protection: Enable branch protection rules for the main branch to prevent direct pushes and enforce code reviews via pull requests.
+## o	Feature Branches: Create feature branches for each new feature or task, branching off from the main branch or development branch.
+## o	Branch Naming Convention: Adopt a consistent naming convention for branches, such as using prefixes (e.g., feature/, bugfix/, hotfix/) followed by a descriptive name.
+## o	Merge Strategy: Use merge strategies such as merge commits or rebase and merge based on team preferences and project requirements.
+## o	Delete Stale Branches: Regularly delete feature branches after they have been merged into the main branch to keep the repository clean and organized.
+
 # •	Commits
+## o	Descriptive Commit Messages: Each commit message should be clear, concise, and descriptive, summarizing the changes made in the commit.
+## o	Atomic Commits: Each commit should represent a single logical change or feature, making it easier to understand and revert changes if necessary.
+## o	Use of Branch Prefixes: Prefix commit messages with the relevant feature or issue number, if applicable, to associate commits with specific tasks or user stories.
+
 # •	Pull Requests
+## o	Code Reviews: All code changes must undergo code reviews by at least one other team member before merging into the main branch.
+## o	Clear Title and Description: PR titles and descriptions should provide context about the changes, including why the changes were made and any relevant background information.
+## o	Link to Issues: PRs should be linked to the corresponding issue or user story in the issue tracker to provide context and facilitate traceability.
+
 # •	Issues
+## o	Clear and Specific Titles: Issue titles should be clear, specific, and descriptive, summarizing the problem or task being addressed.
+## o	Detailed Description: Issues should include a detailed description of the problem, task, or user story, including acceptance criteria and any relevant context or constraints.
+## o	Assignment and Labels: Assign issues to the appropriate team member and apply relevant labels (e.g., bug, enhancement, documentation) to categorize and prioritize tasks.
+
 # •	CI/CD Strategy 
 # •	Deployment

@@ -1,3 +1,4 @@
+According to our Architect(Dhinaz Rangasamy) He was originally thinking about Model View Controller, but he wanted to find something that would fit in better with the Client Side Architecture instead. He found something called API Gateway that could serve as a centralized entry point for managing, routing, and securing API traffic in a distributed system architecture.
 # Network Architecture Utilized 
 ## Client/Server Architecture( two-tier architecture)
 This is a software architecture model that divides an application into two separate components, those components being the client and the server. Each component has its own distinct responsibilities while they interact with each other to fulfil the requirements of the application.

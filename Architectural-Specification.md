@@ -1,1 +1,0 @@
-Documents focused on the design of the system architecture and the iterations of it.

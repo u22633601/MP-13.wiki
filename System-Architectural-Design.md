@@ -21,3 +21,32 @@ The use of Representational State Transfer APIs allows the there to be communica
 With the use of SPAs there will be resources loaded such as JavaScript files, CSS stylesheets, and data asynchronously to minimize page load times and improve performance. This is accomplished by lazy loading, where resources are loaded on-demand as needed.
 #### o	Browser History Manipulation
 With the use of SPAs there will be browser’s History API to manipulate the browser history and enable features like forward and backward navigation within the application without triggering a full page reload. This will means users experience a more native app.
+# Software Architecture
+## API Gateway
+This is a server or service that acts as an intermediary between clients (such as web or mobile applications) and backend services (such as microservices, databases, or legacy systems) in a distributed system architecture. It serves as a single entry point for all client requests and provides various functionalities to manage, route, and secure API traffic. It serves as a centralized entry point for managing, routing, and securing API traffic in a distributed system architecture. It abstracts away the complexities of backend services, simplifies client interactions, and provides essential functionalities for ensuring reliability, security, and scalability of API-based applications.
+## Key Components and functionality of an API Gateway
+### o	API Routing and Composition
+The API Gateway routes incoming requests from clients to the appropriate backend services based on predefined rules and configurations.
+It may support dynamic routing, allowing requests to be routed based on criteria such as HTTP methods, URL paths, headers, or query parameters.
+The API Gateway can also aggregate or compose multiple backend API calls into a single response, reducing latency and simplifying client interactions.
+### o	Protocol Translation
+The API Gateway can handle protocol translation, allowing clients to communicate using different protocols (such as HTTP, WebSocket, or gRPC) than those supported by the backend services.
+It may translate requests and responses between different protocols to ensure compatibility and interoperability between clients and backend systems.
+### o	Request and Response Transformation
+The API Gateway can modify or transform incoming requests or outgoing responses to meet the requirements of clients or backend services.
+It may perform tasks such as request/response body manipulation, header modification, data format conversion (e.g., JSON to XML), or payload encryption/decryption.
+### o	Security and Authentication
+The API Gateway enforces security policies and authentication mechanisms to protect API endpoints from unauthorized access and attacks.
+It may support authentication methods such as API keys, OAuth, JWT tokens, or custom authentication schemes, verifying the identity of clients before allowing access to backend services.
+### o	Rate Limiting and Throttling
+The API Gateway can enforce rate limiting and request throttling policies to prevent abuse, mitigate Denial of Service (DoS) attacks, and ensure fair usage of backend resources.
+It may restrict the number of requests per client or IP address, limit request rates over a specific time period, or apply dynamic throttling based on usage patterns.
+### o	Logging and Monitoring
+The API Gateway logs detailed information about incoming requests, outgoing responses, and traffic patterns for monitoring, debugging, and auditing purposes.
+It may integrate with logging and monitoring tools to collect metrics, track performance, and detect anomalies in API traffic.
+### o	Caching
+The API Gateway can cache responses from backend services to improve performance and reduce latency for frequently accessed data.
+It may cache responses at various levels (e.g., edge caching, CDN caching, or local caching) and invalidate cache entries based on cache expiration policies or cache control headers.
+### o	Load Balancing and High Availability
+The API Gateway can distribute incoming requests across multiple instances of backend services to ensure scalability, fault tolerance, and high availability.
+It may support various load balancing algorithms (e.g., round-robin, least connections, or weighted distribution) to optimize resource utilization and distribute traffic evenly.
